@@ -26,7 +26,7 @@ from dataclasses import dataclass, field
 import anthropic
 from pydantic import BaseModel, Field
 
-DEFAULT_MODEL = "claude-opus-5"
+DEFAULT_MODEL = "claude-opus-5-6"
 # Illustrative USD per million tokens, for the cost estimate only: check the pricing page.
 PRICE_IN, PRICE_OUT = 5.00, 25.00
 
