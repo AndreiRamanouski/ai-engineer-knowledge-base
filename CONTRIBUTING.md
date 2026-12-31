@@ -102,6 +102,7 @@ Every page starts with a title and a metadata line:
 CI runs these on every pull request; run them locally before pushing:
 
 ```bash
+python3 scripts/lint.py --offline    # all structure checks in one command (below)
 python3 scripts/generate_toc.py      # regenerate the linked tables of contents in the READMEs
 python3 scripts/check_links.py       # verify that relative links resolve
 npx markdownlint-cli2 "path/to/changed file.md"   # lint the files you changed
@@ -112,6 +113,8 @@ After an SDK or API version upgrade, and every few months, run the API smoke tes
 ```bash
 python3 scripts/smoke_test_api.py            # add --batch to include the slower batch check
 ```
+
+To find outdated content (old pages, libraries behind their latest release, API version and model changes, broken external links), run `python3 scripts/lint.py`; it also runs the structure checks above. [AGENTS.md](AGENTS.md) describes the full update workflow, for people and for any coding agent.
 
 ---
 
