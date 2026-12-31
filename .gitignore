@@ -3,3 +3,6 @@ node_modules/
 __pycache__/
 .venv/
 .env
+kb-audit.md
+kb-audit.json
+smoke*.json
